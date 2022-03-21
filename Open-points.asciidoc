@@ -6,12 +6,15 @@
 
 === Higher priority
 
+* [ ] Transform into a tool collection & rename project
 * [ ] Improve logging
 * [ ] Provide more documentation and link to existing docs
 
 === Lower priority
 
 * [ ] Expose basic theming options of JavaFX
+* [ ] Provide a more meaningful About functionality with links to GitHub
+* [ ] Create an icon
 
 == CI
 
